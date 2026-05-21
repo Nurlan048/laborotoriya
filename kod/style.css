@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+body {
+    background-color: #f6f8fc;
+    color: #2d3748;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: white;
+    box-shadow: 0 2px 8px;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.papaq {
+    font-size: 28px;
+}
+.basliq strong {
+    font-size: 18px;
+    display: block;
+    color: black;
+}
+.basliq small {
+    font-size: 13px;
+    display: block;
+    color: gray;
+}
+.link {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+.link li a {
+    text-decoration: none;
+    color: gray;
+    font-size: 15px;
+    font-weight: 500;
+}
+.link li a:hover {
+    color: aqua;
+}
+.muraciet {
+    display: inline-block;
+    text-decoration: none;
+    background-color: aqua;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+.proqramlar {
+    padding: 60px 50px;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+.header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.header h2 {
+    font-size: 32px;
+    color: black;
+    margin-bottom: 10px;
+}
+.section-header p {
+    color: gray;
+}
+.container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+.card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 25px;
+    flex: 1;
+    max-width: 400px;
+    box-shadow: 0 4px 12px;
+    border: 1px solid white;
+    display: flex;
+    flex-direction: column;
+}
+.badge {
+    align-self: flex-start;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+.bakalavr { background-color: white; color: #1a56db; }
+.magistr { background-color: white; color: #1a56db; }
+.doktorantura { background-color: white; color: #1a56db; }
+.card h3 {
+    font-size: 19px;
+    color: black;
+    margin-bottom: 12px;
+}
+.veb {
+    font-size: 14px;
+    color: gray;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+hr {
+    border: none;
+    border-top: 1px solid  white;
+    margin: 15px 0;
+}
+.melumat p {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: gray;
+}
+.card h4 {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+.cyber {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+.cyber span {
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    color: gray;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+.etrafli {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    border: 1px solid #1a56db;
+    color: #1a56db;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+} 
+.etrafli:hover {
+    background-color: #1a56db;
+    color: white;
+}
+.qebulqaydasi {
+    background-color: #1d4ed8;
+    color: white;
+    padding: 40px 60px;
+    margin: 30px 50px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.qebulsiyahisi h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+.qebulsiyahisi p {
+    font-size: 15px;
+    max-width: 550px;
+    margin-bottom: 15px;
+}
+.qebul li {
+    list-style: none;
+    font-size: 14px;
+    margin-bottom: 6px;
+    opacity: 0.9;
+}
+.qebulbuton {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 320px;
+}
+.qeydiyat {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background-color: white;
+    color: #1d4ed8;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+}
+.input-placeholder {
+    height: 40px;
+    border-radius: 6px;
+}
